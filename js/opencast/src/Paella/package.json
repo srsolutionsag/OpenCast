@@ -9,18 +9,18 @@
     "@babel/core": "^7.23.0",
     "@babel/preset-env": "^7.22.14",
     "babel-loader": "^9.1.3",
-    "css-loader": "^6.8.1",
+    "css-loader": "^7.1.5",
     "jquery": "^3.7.0",
-    "style-loader": "^3.3.3",
+    "style-loader": "^4.0.0",
     "svg-inline-loader": "^0.8.2",
-    "webpack": "^5.88.2",
+    "webpack": "^5.111.1",
     "webpack-cli": "^5.1.4"
   },
   "dependencies": {
     "@asicupv/paella-basic-plugins": "^2.6.2",
-    "@asicupv/paella-core": "^2.12.12",
-    "@asicupv/paella-extra-plugins": "^2.9.2",
-    "@asicupv/paella-opencast-component": "^2.0.5",
+    "@asicupv/paella-core": "^2.12.15",
+    "@asicupv/paella-extra-plugins": "^2.9.3",
+    "@asicupv/paella-opencast-component": "^2.0.6",
     "@asicupv/paella-opencast-plugins": "^2.0.6",
     "@asicupv/paella-opencast-skin": "^2.0.2",
     "@asicupv/paella-slide-plugins": "^2.6.2",
@@ -28,6 +28,6 @@
     "@asicupv/paella-video-plugins": "^2.5.3",
     "@asicupv/paella-webgl-plugins": "^2.4.2",
     "@asicupv/paella-zoom-plugin": "^2.5.4",
-    "dompurify": "^3.4.13"
+    "dompurify": "^3.4.17"
   }
 }
